@@ -1,4 +1,4 @@
-<!-- Копия. Источник: agent-rules/tree/minecraft/mods/ports/curios-api-port-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
+<!-- Копия. Источник: agent-rules/profiles/nergan/tree/minecraft/mods/ports/curios-api-port-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
 # Curios API — инструкции для AI-агентов
 
 Порт Curios API на Fabric 1.21.1. Только Fabric. Второй загрузчик не добавлять. `mod_id` — `curios`. Пакет своего кода — `com.curios.mod`. Публичный API остаётся в `top.theillusivec4.curios.api`, чтобы чужой код находил те же имена.
@@ -27,6 +27,6 @@ Kidou — локальный инструмент этой мастерской.
 
 ## Craft Anything
 
-См. `agent-rules/skills/craft-anything/SKILL.md`.
+См. `agent-rules/profiles/nergan/skills/craft-anything/SKILL.md`.
 
 Порт Curios уже найден: Fabric 1.21.1, публичный API остаётся в `top.theillusivec4.curios.api`, лицензия LGPL-3.0-or-later. Инструмент не ищет вторую реализацию и не переименовывает API. Deep выключен. Чистая комната уместна, только если владелец просит сверить видимое окно слотов; правки пишут в этот исходник. На Modrinth и CDN порт по-прежнему не публикуют.
